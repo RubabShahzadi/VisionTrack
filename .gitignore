@@ -1,0 +1,72 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+.env.*
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model Weights
+*.onnx
+*.engine
+*.torchscript
+
+# Generated Detection Results
+runs/
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+
+# Local Test Videos
+input_video.mp4
+
+# Generated Processed Videos
+processed_video.mp4
+*_processed.mp4
+
+# Temporary Output
+temp/
+output/
+
+# Input and Output Videos
+data/input/*
+data/output/*
+input_video.mp4
+
+# Keep folder structure
+!data/input/.gitkeep
+!data/output/.gitkeep
